@@ -15,10 +15,10 @@ Download the files from the **Assets** section of the [latest release](https://g
 | Linux 64-bit | `Magnetide-<version>-linux-x64.tar.gz` | Portable archive |
 | Android | `Magnetide-<version>-android-debug.apk` | Debug build for testing/sideloading; not a Google Play release |
 
-Install the Linux package with:
+Install the Linux package with (replace `<version>` with the downloaded version):
 
 ```bash
-sudo apt install ./<downloaded-package-filename>.deb
+sudo apt install "./Magnetide-<version>-linux-amd64.deb"
 ```
 
 SHA-256 checksums for all files are attached to the release as `SHA256SUMS.txt`.
